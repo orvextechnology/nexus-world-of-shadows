@@ -1,0 +1,127 @@
+NEXUS: WORLD OF SHADOWS
+
+DEVELOPMENT ROADMAP
+
+1. PROJECT VISION
+
+Build a cinematic open-world action-adventure game inspired by modern open-world games.
+
+Platforms: Android and PC.
+
+First playable location: Lagos, Nigeria.
+
+Developer: ORVEX TECHNOLOGIES.
+
+2. PHASE 1 — PROJECT FOUNDATION
+
+- Establish Unreal Engine 5 project.
+- Configure C++ gameplay module.
+- Create the main character class.
+- Configure camera and movement.
+- Establish project folder structure.
+- Prepare development documentation.
+
+3. PHASE 2 — FIRST PLAYABLE CHARACTER
+
+- Third-person movement.
+- Walking and running.
+- Jumping.
+- Camera control.
+- Basic character animations.
+- Health system.
+- Android and PC input support.
+
+4. PHASE 3 — LAGOS ENVIRONMENT
+
+- Create the first playable street.
+- Build roads and intersections.
+- Add buildings and shops.
+- Create a small market.
+- Add a residential neighbourhood.
+- Implement basic lighting.
+- Add environmental sounds.
+
+5. PHASE 4 — VEHICLES
+
+- Create the first drivable car.
+- Implement vehicle physics.
+- Add acceleration and braking.
+- Add steering.
+- Implement vehicle camera.
+- Add vehicle entry and exit.
+
+6. PHASE 5 — WORLD SYSTEMS
+
+- Basic pedestrian AI.
+- Basic traffic AI.
+- Day and night cycle.
+- Weather system.
+- Interactive locations.
+- Basic police response.
+
+7. PHASE 6 — MISSIONS
+
+- Mission framework.
+- Mission objectives.
+- Character dialogue.
+- Mission rewards.
+- Checkpoints.
+- First playable story mission.
+
+8. PHASE 7 — GAMEPLAY EXPANSION
+
+- Combat system.
+- Character progression.
+- Vehicle customization.
+- Additional missions.
+- More city districts.
+- Improved world interactions.
+
+9. PHASE 8 — SAVE SYSTEM
+
+- Automatic saving.
+- Manual saving.
+- Mission progress.
+- Vehicle ownership.
+- Character progression.
+
+10. PHASE 9 — MULTIPLAYER
+
+This phase begins only after the single-player foundation is stable.
+
+- Online authentication.
+- Player profiles.
+- Multiplayer sessions.
+- Player synchronization.
+- Cooperative activities.
+
+11. PHASE 10 — OPTIMIZATION
+
+- Android performance testing.
+- PC graphics settings.
+- Memory optimization.
+- Loading optimization.
+- Stability testing.
+- Bug fixing.
+
+12. PHASE 11 — RELEASE PREPARATION
+
+- Final gameplay testing.
+- User interface improvements.
+- Audio polishing.
+- Performance verification.
+- Android packaging.
+- PC packaging.
+- Release preparation.
+
+13. DEVELOPMENT RULE
+
+Each phase must be implemented and tested before depending on it in later phases.
+
+14. FINAL VISION
+
+Create a large, immersive open world with realistic environments, engaging missions, memorable characters and freedom of exploration.
+
+PROJECT: NEXUS — WORLD OF SHADOWS
+
+CREATED BY ORVEX TECHNOLOGIES
