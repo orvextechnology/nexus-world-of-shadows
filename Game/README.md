@@ -1,26 +1,22 @@
-# NEXUS Game Development
+# NEXUS: WORLD OF SHADOWS
 
-## Main Game Modules
+A cinematic open-world action-adventure game for Android and PC.
 
-- Characters
-- Vehicles
-- World
-- Missions
-- Artificial Intelligence
-- Combat
-- Environment
-- Audio
-- User Interface
-- Multiplayer
+## Vision
+Explore multiple countries and cities in a realistic open world.
 
-## First Development Milestone
+## First Location
+Lagos, Nigeria.
 
-Create a playable third-person character in a Lagos-inspired 3D environment.
+## Technology
+- Unreal Engine 5
+- C++
+- C#
+- JavaScript
 
-## Engine
+## Platforms
+- Android
+- Windows PC
 
-Unreal Engine 5
-
-## Primary Language
-
-C++
+## Development
+Created by ORVEX TECHNOLOGIES.
