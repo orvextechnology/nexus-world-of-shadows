@@ -20,6 +20,12 @@ protected:
         class UInputComponent* PlayerInputComponent
     ) override;
 
+    UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "Movement")
+    float WalkSpeed = 450.0f;
+
+    UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "Movement")
+    float SprintSpeed = 750.0f;
+
 private:
     UPROPERTY(VisibleAnywhere, Category = "Camera")
     USpringArmComponent* CameraBoom;
@@ -31,4 +37,10 @@ private:
     void MoveRight(float Value);
     void Turn(float Value);
     void LookUp(float Value);
+
+    void StartSprint();
+    void StopSprint();
+
+    void StartJump();
+    void StopJump();
 };
