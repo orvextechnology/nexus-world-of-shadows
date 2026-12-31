@@ -7,7 +7,7 @@
 
 ANexusCharacter::ANexusCharacter()
 {
-    PrimaryActorTick.bCanEverTick = true;
+    PrimaryActorTick.bCanEverTick = false;
 
     bUseControllerRotationPitch = false;
     bUseControllerRotationYaw = false;
@@ -15,6 +15,9 @@ ANexusCharacter::ANexusCharacter()
 
     GetCharacterMovement()->bOrientRotationToMovement = true;
     GetCharacterMovement()->RotationRate = FRotator(0.0f, 540.0f, 0.0f);
+    GetCharacterMovement()->MaxWalkSpeed = WalkSpeed;
+    GetCharacterMovement()->JumpZVelocity = 600.0f;
+    GetCharacterMovement()->AirControl = 0.35f;
 
     CameraBoom = CreateDefaultSubobject<USpringArmComponent>(TEXT("CameraBoom"));
     CameraBoom->SetupAttachment(RootComponent);
@@ -35,6 +38,12 @@ void ANexusCharacter::SetupPlayerInputComponent(
     PlayerInputComponent->BindAxis("MoveRight", this, &ANexusCharacter::MoveRight);
     PlayerInputComponent->BindAxis("Turn", this, &ANexusCharacter::Turn);
     PlayerInputComponent->BindAxis("LookUp", this, &ANexusCharacter::LookUp);
+
+    PlayerInputComponent->BindAction("Sprint", IE_Pressed, this, &ANexusCharacter::StartSprint);
+    PlayerInputComponent->BindAction("Sprint", IE_Released, this, &ANexusCharacter::StopSprint);
+
+    PlayerInputComponent->BindAction("Jump", IE_Pressed, this, &ANexusCharacter::StartJump);
+    PlayerInputComponent->BindAction("Jump", IE_Released, this, &ANexusCharacter::StopJump);
 }
 
 void ANexusCharacter::MoveForward(float Value)
@@ -67,4 +76,24 @@ void ANexusCharacter::Turn(float Value)
 void ANexusCharacter::LookUp(float Value)
 {
     AddControllerPitchInput(Value);
+}
+
+void ANexusCharacter::StartSprint()
+{
+    GetCharacterMovement()->MaxWalkSpeed = SprintSpeed;
+}
+
+void ANexusCharacter::StopSprint()
+{
+    GetCharacterMovement()->MaxWalkSpeed = WalkSpeed;
+}
+
+void ANexusCharacter::StartJump()
+{
+    Jump();
+}
+
+void ANexusCharacter::StopJump()
+{
+    StopJumping();
 }
